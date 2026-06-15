@@ -1,0 +1,72 @@
+{
+  "siteId": "home-no-equipment-fitness",
+  "generatedAt": "2026-06-05T16:42:07.840961",
+  "categories": [
+    "beginner-home-no-equipment-fitness",
+    "advanced-home-no-equipment-fitness",
+    "tips-home-no-equipment-fitness",
+    "history-home-no-equipment-fitness",
+    "trending-home-no-equipment-fitness",
+    "tutorials-home-no-equipment-fitness"
+  ],
+  "categoryData": [
+    {
+      "category_slug": "beginner-home-no-equipment-fitness",
+      "category_name": "Beginner Home No Equipment Fitness"
+    },
+    {
+      "category_slug": "advanced-home-no-equipment-fitness",
+      "category_name": "Advanced Home No Equipment Fitness"
+    },
+    {
+      "category_slug": "tips-home-no-equipment-fitness",
+      "category_name": "Home No Equipment Fitness Tips"
+    },
+    {
+      "category_slug": "history-home-no-equipment-fitness",
+      "category_name": "Home No Equipment Fitness History"
+    },
+    {
+      "category_slug": "trending-home-no-equipment-fitness",
+      "category_name": "Trending Home No Equipment Fitness"
+    },
+    {
+      "category_slug": "tutorials-home-no-equipment-fitness",
+      "category_name": "Home No Equipment Fitness Tutorials"
+    }
+  ],
+  "articleCount": 108,
+  "design": {
+    "site_id": "home-no-equipment-fitness",
+    "color_scheme": {
+      "name": "Modern Slate",
+      "primary": "#0f172a",
+      "secondary": "#334155",
+      "accent": "#38bdf8",
+      "background": "#f1f5f9",
+      "text": "#1e293b",
+      "light": "#e2e8f0"
+    },
+    "font": {
+      "name": "Roboto",
+      "family": "'Roboto', sans-serif",
+      "import": "@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap');"
+    },
+    "layout": "centered-wide",
+    "border_radius": "16px",
+    "box_shadow": "none",
+    "article_card_style": "list",
+    "header_style": "minimal",
+    "footer_style": "detailed",
+    "modules": [
+      "stats-widget",
+      "newsletter-signup",
+      "trending-articles",
+      "featured-section",
+      "category-highlights",
+      "social-links"
+    ],
+    "site_title": "Home No Equipment Fitness Central",
+    "articles_per_row": 1
+  }
+}
